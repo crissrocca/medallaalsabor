@@ -1,0 +1,10 @@
+# Configuración local de VS Code y credenciales de acceso al servidor (SFTP/FTP)
+.vscode/
+
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
+
+# Dependencias y archivos temporales habituales
+*.log
+.env
