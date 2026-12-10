@@ -1001,6 +1001,10 @@
   margin-top: 80px;
 }
 
+.sponsor-tier-latest {
+  grid-template-columns: 200px repeat(6, 1fr);
+}
+
 .sponsor-tier > p {
   letter-spacing: 0.12em;
   text-transform: uppercase;

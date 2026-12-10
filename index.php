@@ -471,8 +471,8 @@
         <div class="logo-placeholder">LOGOTIPO<br><small>por confirmar</small></div>
         <div class="logo-placeholder">LOGOTIPO<br><small>por confirmar</small></div>
       </div>
-      <div class="sponsor-tier">
-        <p>Gastronomía</p>
+      <div class="sponsor-tier sponsor-tier-latest">
+        <p>Licencias Comerciales</p>
         <div class="logo-placeholder">
           <svg class="brxe-svg w-full md:max-w-[250px] py-0 max-w-[150px]" id="brxe-zavdny"
             xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
@@ -523,6 +523,8 @@
             </defs>
           </svg>
         </div>
+        <div class="logo-placeholder">LOGOTIPO<br><small>por confirmar</small></div>
+        <div class="logo-placeholder">LOGOTIPO<br><small>por confirmar</small></div>
         <div class="logo-placeholder">LOGOTIPO<br><small>por confirmar</small></div>
         <div class="logo-placeholder">LOGOTIPO<br><small>por confirmar</small></div>
         <div class="logo-placeholder">LOGOTIPO<br><small>por confirmar</small></div>
